@@ -13,7 +13,8 @@ rpg-me:not(:defined) {
 }
 
 /* first tab stop: past the network bar to the character builder (WCAG 2.4.1) */
-.skip-link {
+/* outranks DDD's global body a:any-link colors */
+body > a.skip-link[href] {
   position: absolute;
   left: 8px;
   top: 8px;
@@ -24,7 +25,7 @@ rpg-me:not(:defined) {
   color: light-dark(#001e44, #ffffff);
   transform: translateY(-200%);
 }
-.skip-link:focus {
+body > a.skip-link[href]:focus {
   transform: none;
   outline: 2px solid currentColor;
 }
