@@ -32,8 +32,9 @@
   <link rel="stylesheet" href="styles.css" />
 </head>
 <body>
+  <a class="skip-link" href="#content">Skip to content</a>
   <hax-network-bar current="rpg"></hax-network-bar>
-  <rpg-me></rpg-me>
+  <rpg-me id="content" tabindex="-1"></rpg-me>
   <script type="module">
     import "@haxtheweb/hax-network-bar/hax-network-bar.js";
     import "./rpg-me.js";
