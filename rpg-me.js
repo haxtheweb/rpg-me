@@ -46,6 +46,7 @@ export class RpgMe extends DDDSuper(I18NMixin(LitElement)) {
       element: "rpg-character in the element portfolio",
       network: "Part of HAX Art, in the HAX network.",
       art: "HAX Art",
+      status: "Service status",
     };
     this.registerLocalization({
       context: this,
@@ -385,6 +386,7 @@ export class RpgMe extends DDDSuper(I18NMixin(LitElement)) {
           <a href="https://github.com/haxtheweb/rpg-me">${this.t.source}</a>
           <a href="https://webcomponents.hax.cloud">${this.t.element}</a>
           <a href="https://art.hax.cloud/">${this.t.art}</a>
+          <a href="https://status.hax.cloud">${this.t.status}</a>
           <span class="note">${this.t.network}</span>
         </div>
       </footer>
